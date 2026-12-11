@@ -39,7 +39,7 @@ const projects = {
     description:'A private native iPhone strength-training product in development, connecting planning, set logging, timed rest, interrupted-session continuity and retained training history.',
     images:[{src:'assets/projects/setflow-active.png',alt:'SetFlow active workout logging with synthetic data',caption:'October 31, 2026 iOS Simulator capture with synthetic workout data. This is not a physical-device or released-app claim.',phone:true},{src:'assets/projects/setflow-history.png',alt:'SetFlow workout history with synthetic session records',caption:'Dated synthetic iOS Simulator example of retained workout history.',phone:true}],
     details:['Product decisions focus on useful workout flows, input correctness and consistency between UI state and saved records.', 'SwiftUI and SwiftData underpin the native interface and local persistence.', 'A separate product review includes a 94-second walkthrough and dated synthetic demonstrations.'],
-    credit:'My role is independent product direction and review. Coding agents provided substantial implementation, debugging, tests and documentation; most app code was AI-generated. Private, in development and pre-beta: no App Store release or beta access.',
+    credit:'My role is product direction and review; the app is built with AI coding tools. Private, in development and pre-beta: no App Store release or beta access.',
     links:[{label:'Product case study',href:github+'setflow-product-case-study'},{label:'Watch the walkthrough',href:'https://setflow-review-nov03.vanshverma0401.chatgpt.site/watch#momentum'}]
   },
   zillow:{

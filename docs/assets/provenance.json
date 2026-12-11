@@ -95,8 +95,8 @@
       "sha256": "f9623d508b91466405c71c5efa711f6ba7ef1dad36150bef7b54c498697bb008",
       "bytes": 2164862,
       "caption": "SetFlow active set logging in a synthetic iOS Simulator scenario.",
-      "context": "Native Simulator capture dated October 31, 2026. Private app in development before beta. Independent product direction and review with substantial AI-assisted implementation; most app code was generated with coding agents. Not physical-device, release-readiness or adoption evidence.",
-      "contribution_label": "Independent product direction; substantial AI-assisted implementation",
+      "context": "Native Simulator capture dated October 31, 2026. Private app in development before beta. Independent product direction and review; built with AI coding tools. Not physical-device, release-readiness or adoption evidence.",
+      "contribution_label": "Independent product direction; built with AI coding tools",
       "credited_authors": [
         "Vansh Verma"
       ],
@@ -109,8 +109,8 @@
       "sha256": "43e6b39fe480ad659b8530cb1fa3e02cd87655c996d6452d2f9ec19935210ce1",
       "bytes": 821482,
       "caption": "SetFlow History retaining three synthetic sets after relaunch.",
-      "context": "Native Simulator capture dated October 31, 2026, using the synthetic three-set fixture. Private pre-beta app; substantial AI-assisted implementation. Not physical-device behavior, broad correctness or release-readiness evidence.",
-      "contribution_label": "Independent product direction; substantial AI-assisted implementation",
+      "context": "Native Simulator capture dated October 31, 2026, using the synthetic three-set fixture. Private pre-beta app; built with AI coding tools. Not physical-device behavior, broad correctness or release-readiness evidence.",
+      "contribution_label": "Independent product direction; built with AI coding tools",
       "credited_authors": [
         "Vansh Verma"
       ],
