@@ -13,13 +13,13 @@
   <link rel="preload" href="assets/fonts/sora.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/fonts/manrope.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css?v=36d76621f976">
-  <script src="app.js?v=e4948f281a6c" defer></script>
+  <script src="app.js?v=8573276049b7" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="identity" href="#" aria-label="Vansh Verma, home"><span class="monogram" aria-hidden="true">vv<span>↗</span></span><span>Vansh Verma<span class="identity-sub">DATA · CODE · PRODUCT</span></span></a>
-    <nav aria-label="Main navigation"><a href="#work"><span>01</span> Work</a><a href="#toolkit"><span>02</span> Toolkit</a><a href="#about"><span>03</span> About</a></nav>
+    <nav aria-label="Main navigation"><a href="#research"><span>01</span> Research</a><a href="#work"><span>02</span> Work</a><a href="#toolkit"><span>03</span> Toolkit</a><a href="#about"><span>04</span> About</a></nav>
     <a class="nav-contact" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
   </header>
 
@@ -57,8 +57,51 @@
       <div class="hero-baseline"><span>BUILD WITH INTENT. VERIFY THE RESULT.</span><a href="#work" aria-label="Scroll to selected work">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
     </section>
 
+    <section class="work-section section-shell" id="research" aria-labelledby="research-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / RESEARCH</p><h2 id="research-title">Research</h2></div></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="card-copy">
+            <div class="project-topline"><span class="project-index">RESEARCH / 01</span></div>
+            <h3><a href="https://github.com/vanshverma0401-wq/nba-forecast-leakage">Information leakage in NBA win-probability forecasts</a></h3>
+            <p>Full-season aggregates cut apparent logistic log loss by 0.028 nats per game on 6,150 test games, and by 0.029 on 5,909 earlier-era games.</p>
+            <p class="evidence-note">Working paper, December 2026.</p>
+            <a class="card-link" href="https://github.com/vanshverma0401-wq/nba-forecast-leakage">Explore the repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="card-copy">
+            <div class="project-topline"><span class="project-index">RESEARCH / 02</span></div>
+            <h3><a href="https://github.com/vanshverma0401-wq/forward-forward-reconstruction">Forward-Forward reconstruction</a></h3>
+            <p>An independent re-evaluation of the AMSGA preprint (arXiv:2605.18804, with Salar Beigzad). The full method fell 3.3 points short of a matched baseline on MNIST; a local variant beat it on all five seed pairs (+2.2 on MNIST, +1.9 on Fashion-MNIST).</p>
+            <p class="evidence-note">Report in preparation.</p>
+            <a class="card-link" href="https://github.com/vanshverma0401-wq/forward-forward-reconstruction">Explore the repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="card-copy">
+            <div class="project-topline"><span class="project-index">RESEARCH / 03</span></div>
+            <h3><a href="https://github.com/vanshverma0401-wq/founding-lines">Founding Lines</a></h3>
+            <p>A turn-based strategy world for studying language-model decisions; in four shuffled-order games, two small models each picked the first listed option in 7 of 8 opening choices.</p>
+            <p class="evidence-note">V1; four-model comparison planned.</p>
+            <a class="card-link" href="https://github.com/vanshverma0401-wq/founding-lines">Explore the repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="card-copy">
+            <div class="project-topline"><span class="project-index">RESEARCH / 04</span></div>
+            <h3><a href="https://github.com/vanshverma0401-wq/basketball-stat-builder">Basketball Stat Builder</a></h3>
+            <p>Human-in-the-loop shot review for practice video, with suggested shots, an editable shot log and a stat line.</p>
+            <p class="evidence-note">V1; two-reviewer study planned.</p>
+            <a class="card-link" href="https://github.com/vanshverma0401-wq/basketball-stat-builder">Explore the repository <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="work-footer">Each project was developed collaboratively with AI assistance; each repository states the roles.</p>
+    </section>
+
     <section class="work-section section-shell" id="work" aria-labelledby="work-title">
-      <div class="section-heading"><div><p class="eyebrow">01 / SELECTED WORK</p><h2 id="work-title">Proof, in<br><span class="muted-word">the details.</span></h2></div><p>A collection of pipelines, experiments and products.<br>Open a project to see the result — and what it actually demonstrates.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">02 / SELECTED WORK</p><h2 id="work-title">Proof, in<br><span class="muted-word">the details.</span></h2></div><p>A collection of pipelines, experiments and products.<br>Open a project to see the result — and what it actually demonstrates.</p></div>
       <div class="work-toolbar"><div class="filters" role="group" aria-label="Filter projects" hidden><button type="button" data-filter="all" aria-pressed="true">All work <span>13</span></button><button type="button" data-filter="data" aria-pressed="false">Data engineering</button><button type="button" data-filter="ml" aria-pressed="false">ML & analytics</button><button type="button" data-filter="bi" aria-pressed="false">Business intelligence</button><button type="button" data-filter="product" aria-pressed="false">Product & software</button></div><p class="project-count" aria-live="polite" aria-atomic="true">13 PROJECTS</p></div>
 
       <div class="project-grid" id="project-grid">
@@ -168,7 +211,7 @@
     </section>
 
     <section class="toolkit-section section-shell" id="toolkit" aria-labelledby="toolkit-title">
-      <div class="section-heading"><div><p class="eyebrow">02 / THE TOOLKIT</p><h2 id="toolkit-title">Skills, with<br><span class="muted-word">something to show.</span></h2></div><p>The stack is a means to an outcome.<br>These are the tools I’ve used in the linked work.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">03 / THE TOOLKIT</p><h2 id="toolkit-title">Skills, with<br><span class="muted-word">something to show.</span></h2></div><p>The stack is a means to an outcome.<br>These are the tools I’ve used in the linked work.</p></div>
       <div class="skill-grid">
         <article><span class="skill-number">A</span><div class="skill-heading"><h3>Structure the data.</h3><span aria-hidden="true">⤢</span></div><p>Ingest, clean, join and model. Make the assumptions visible and the resulting tables useful.</p><ul class="skill-list"><li>Python / SQL</li><li>PySpark / Spark SQL</li><li>Amazon S3 / Parquet</li><li>Oracle / relational design</li><li>ETL / data quality</li></ul><a href="https://github.com/vanshverma0401-wq/fragrance-data-lake-pyspark">Fragrance pipeline <span aria-hidden="true">↗</span></a><a href="https://github.com/vanshverma0401-wq/nba-oracle-relational-model">Oracle model <span aria-hidden="true">↗</span></a></article>
         <article><span class="skill-number">B</span><div class="skill-heading"><h3>Test the question.</h3><span aria-hidden="true">⌁</span></div><p>Explore the pattern, establish a baseline and evaluate without hiding the uncertainty.</p><ul class="skill-list"><li>Pandas / NumPy</li><li>scikit-learn / XGBoost</li><li>Feature engineering</li><li>Time-aware evaluation</li><li>Tableau / Power BI</li></ul><a href="https://github.com/vanshverma0401-wq/zillow-housing-market-analysis/blob/main/REPLAY_EXTENSION.md">Zillow benchmark <span aria-hidden="true">↗</span></a><a href="https://github.com/vanshverma0401-wq/healthcare-ml-operations-analysis/blob/main/REPLAY_EXTENSION.md">Healthcare evaluation <span aria-hidden="true">↗</span></a></article>
@@ -178,10 +221,10 @@
 
     <section class="about-section section-shell" id="about" aria-labelledby="about-title">
       <div class="about-mark" aria-hidden="true"><span>v</span><span>v</span><small>ALWAYS<br>IN PROGRESS.</small></div>
-      <div class="about-copy"><p class="eyebrow">03 / A LITTLE CONTEXT</p><h2 id="about-title">Curious by default.<br><span class="muted-word">Practical by choice.</span></h2><p>I’m completing an M.S. in Data Science at the University of St. Thomas, with a 4.0/4.0 GPA and expected graduation in May 2027.</p><p>I enjoy the full path from a messy dataset to an explanation someone can act on. I’m looking for data engineering and analytics engineering roles starting June 2027.</p><div class="background-notes"><div><span>EARLIER EXPERIENCE</span><p>Cognizant, Dec 2021 to Feb 2023: trainee, then Programmer Analyst. Team applications with Angular, Java/Spring REST APIs and SQL.</p></div></div><div class="about-meta"><span>BASED IN MINNEAPOLIS</span><span>OPEN TO U.S. RELOCATION</span><span>SEEKING DATA ENGINEERING ROLES, JUNE 2027</span></div></div>
+      <div class="about-copy"><p class="eyebrow">04 / A LITTLE CONTEXT</p><h2 id="about-title">Curious by default.<br><span class="muted-word">Practical by choice.</span></h2><p>I’m completing an M.S. in Data Science at the University of St. Thomas, with a 4.0/4.0 GPA and expected graduation in May 2027.</p><p>I enjoy the full path from a messy dataset to an explanation someone can act on.</p><div class="background-notes"><div><span>EARLIER EXPERIENCE</span><p>Cognizant, Dec 2021 to Feb 2023: trainee, then Programmer Analyst. Team applications with Angular, Java/Spring REST APIs and SQL.</p></div></div><div class="about-meta"><span>BASED IN MINNEAPOLIS</span></div></div>
     </section>
 
-    <section class="contact-section section-shell" id="contact" aria-labelledby="contact-title"><p class="eyebrow">NEXT / LET’S CONNECT</p><div class="contact-layout"><h2 id="contact-title">Good work starts<br>with a <span>conversation.</span></h2><div><p>I’m targeting a June 2027 full-time start in data engineering or analytics, U.S.-wide or remote.</p><a class="button button-mint" href="https://www.linkedin.com/in/vansh-verma-403377333/">Connect on LinkedIn <span aria-hidden="true">↗</span></a><a class="contact-github" href="https://github.com/vanshverma0401-wq">Explore the code on GitHub <span aria-hidden="true">↗</span></a></div></div></section>
+    <section class="contact-section section-shell" id="contact" aria-labelledby="contact-title"><p class="eyebrow">NEXT / LET’S CONNECT</p><div class="contact-layout"><h2 id="contact-title">Good work starts<br>with a <span>conversation.</span></h2><div><p>I'm happy to talk about research, data work or any of the projects here.</p><a class="button button-mint" href="https://www.linkedin.com/in/vansh-verma-403377333/">Connect on LinkedIn <span aria-hidden="true">↗</span></a><a class="contact-github" href="https://github.com/vanshverma0401-wq">Explore the code on GitHub <span aria-hidden="true">↗</span></a></div></div></section>
   </main>
 
   <footer class="site-footer section-shell"><a class="footer-name" href="#">Vansh Verma <span aria-hidden="true">↗</span></a><span>DATA · CODE · PRODUCT</span><p>Public project evidence · November 2026</p><a href="assets/provenance.json">Visual sources & attribution</a></footer>

@@ -3,12 +3,39 @@
   <img src="assets/profile/portfolio-hero.svg" alt="Vansh Verma. Make data useful. Then build on it. Python and SQL data workflows, analytics and software products. Minneapolis; class of 2027. Individual academic Fragrance pipeline: 23.9M reviews parsed, 57.4K products and 1.25M joined review rows." width="100%">
 </picture>
 
-<p align="center"><a href="#selected-work"><strong>01 &nbsp; Work ↓</strong></a> &nbsp; · &nbsp; <a href="#the-toolkit"><strong>02 &nbsp; Toolkit ↓</strong></a> &nbsp; · &nbsp; <a href="#about"><strong>03 &nbsp; About ↓</strong></a> &nbsp; · &nbsp; <a href="https://vanshverma0401-wq.github.io/vanshverma0401-wq/"><strong>Interactive portfolio ↗</strong></a></p>
+<p align="center"><a href="#research"><strong>01 &nbsp; Research ↓</strong></a> &nbsp; · &nbsp; <a href="#selected-work"><strong>02 &nbsp; Work ↓</strong></a> &nbsp; · &nbsp; <a href="#the-toolkit"><strong>03 &nbsp; Toolkit ↓</strong></a> &nbsp; · &nbsp; <a href="#about"><strong>04 &nbsp; About ↓</strong></a> &nbsp; · &nbsp; <a href="https://vanshverma0401-wq.github.io/vanshverma0401-wq/"><strong>Interactive portfolio ↗</strong></a></p>
 
-I’m Vansh, an **M.S. Data Science student** looking for **data engineering and analytics engineering roles from June 2027**. I build Python and SQL pipelines, Snowflake/dbt models and PySpark data lakes, and each repo states what it proves and what it doesn’t.
+I'm Vansh, an **M.S. Data Science student** at the University of St. Thomas. I study when a model's reported results hold up, from information leakage in NBA win-probability forecasts to re-testing my own co-authored preprint, and I build Python and SQL pipelines, Snowflake/dbt models and PySpark data lakes. Each repo states what it proves and what it doesn't.
 
 **University of St. Thomas · 4.0/4.0 GPA · Expected May 2027**<br>
-Minneapolis, MN · Open to relocation anywhere in the U.S.
+Minneapolis, MN
+
+## Research
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vanshverma0401-wq/nba-forecast-leakage">Information leakage in NBA win-probability forecasts</a></h3>
+      <p>Full-season aggregates cut apparent logistic log loss by 0.028 nats per game on 6,150 test games, and by 0.029 on 5,909 earlier-era games. Working paper, December 2026.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vanshverma0401-wq/forward-forward-reconstruction">Forward-Forward reconstruction</a></h3>
+      <p>An independent re-evaluation of the AMSGA preprint (arXiv:2605.18804, with Salar Beigzad). The full method fell 3.3 points short of a matched baseline on MNIST; a local variant beat it on all five seed pairs (+2.2 on MNIST, +1.9 on Fashion-MNIST). Report in preparation.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vanshverma0401-wq/founding-lines">Founding Lines</a></h3>
+      <p>A turn-based strategy world for studying language-model decisions; in four shuffled-order games, two small models each picked the first listed option in 7 of 8 opening choices. V1; four-model comparison planned.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vanshverma0401-wq/basketball-stat-builder">Basketball Stat Builder</a></h3>
+      <p>Human-in-the-loop shot review for practice video, with suggested shots, an editable shot log and a stat line. V1; two-reviewer study planned.</p>
+    </td>
+  </tr>
+</table>
+
+Each project was developed collaboratively with AI assistance; each repository states the roles.
 
 ## Selected work
 
@@ -130,7 +157,7 @@ I enjoy the full path from a messy dataset to a table or chart someone can act o
 
 Before my master’s I spent Dec 2021 to Feb 2023 at **Cognizant**, first as a trainee and then as a Programmer Analyst, working in a team on Angular and Java/Spring applications with REST APIs and SQL, and debugging across the front end, API and database.
 
-**Good work starts with a conversation.** I’m looking for data engineering and analytics engineering roles starting June 2027, and I’m also open to analytics and BI.
+**Good work starts with a conversation.** I'm happy to talk about research, data work or any of the projects here.
 
 <p><a href="https://www.linkedin.com/in/vansh-verma-403377333/"><strong>Connect on LinkedIn ↗</strong></a> &nbsp; · &nbsp; <a href="https://vanshverma0401-wq.github.io/vanshverma0401-wq/">Interactive portfolio ↗</a> &nbsp; · &nbsp; <a href="https://github.com/vanshverma0401-wq?tab=repositories">Browse the repositories ↗</a></p>
 

@@ -100,7 +100,7 @@ const projects = {
 
 // The static project content and source links remain useful without JavaScript.
 const filterGroup = document.querySelector('.filters');
-const cards = Array.from(document.querySelectorAll('.project-card'));
+const cards = Array.from(document.querySelectorAll('#project-grid .project-card'));
 const count = document.querySelector('.project-count');
 if (filterGroup && cards.length) {
   filterGroup.hidden = false;
