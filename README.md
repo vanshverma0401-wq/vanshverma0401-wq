@@ -5,7 +5,7 @@
 
 <p align="center"><a href="#research"><strong>01 &nbsp; Research ↓</strong></a> &nbsp; · &nbsp; <a href="#selected-work"><strong>02 &nbsp; Work ↓</strong></a> &nbsp; · &nbsp; <a href="#the-toolkit"><strong>03 &nbsp; Toolkit ↓</strong></a> &nbsp; · &nbsp; <a href="#about"><strong>04 &nbsp; About ↓</strong></a> &nbsp; · &nbsp; <a href="https://vanshverma0401-wq.github.io/vanshverma0401-wq/"><strong>Interactive portfolio ↗</strong></a></p>
 
-I'm Vansh, an **M.S. Data Science student** at the University of St. Thomas. I study when a model's reported results hold up, from information leakage in NBA win-probability forecasts to re-testing my own co-authored preprint, and I build Python and SQL pipelines, Snowflake/dbt models and PySpark data lakes. Each repo states what it proves and what it doesn't.
+I'm Vansh, an **M.S. Data Science student** at the University of St. Thomas. I study when a model's reported results hold up, from information leakage in NBA win-probability forecasts and AI coding agents reviewing each other's work to re-testing my own co-authored preprint, and I build Python and SQL pipelines, Snowflake/dbt models and PySpark data lakes. Each repo states what it proves and what it doesn't.
 
 **University of St. Thomas · 4.0/4.0 GPA · Expected May 2027**<br>
 Minneapolis, MN
@@ -16,21 +16,31 @@ Minneapolis, MN
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vanshverma0401-wq/nba-forecast-leakage">Information leakage in NBA win-probability forecasts</a></h3>
-      <p>Full-season aggregates cut apparent logistic log loss by 0.028 nats per game on 6,150 test games, and by 0.029 on 5,909 earlier-era games. Working paper, December 2026.</p>
+      <p>Full-season aggregates cut apparent logistic log loss by 0.028 nats per game on 6,150 test games, and by 0.029 on 5,909 earlier-era games. Version 1.0.0 with a working paper, December 2026.</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/vanshverma0401-wq/forward-forward-reconstruction">Forward-Forward reconstruction</a></h3>
-      <p>An independent re-evaluation of the AMSGA preprint (arXiv:2605.18804, with Salar Beigzad). The full method fell 3.3 points short of a matched baseline on MNIST; a local variant beat it on all five seed pairs (+2.2 on MNIST, +1.9 on Fashion-MNIST). Report in preparation.</p>
+      <h3><a href="https://github.com/vanshverma0401-wq/second-pass-lab">Second Pass Lab</a></h3>
+      <p>When should a coding agent act on another agent's review? Claude Code and Codex review each other's programs, and every review claim is checked by running it. Across 253 live sessions, checking almost never changed the feedback, and the check blocked all 25 deliberately false claims. Version 1.0.0, exploratory research.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/vanshverma0401-wq/founding-lines">Founding Lines</a></h3>
-      <p>A turn-based strategy world for studying language-model decisions; in four shuffled-order games, two small models each picked the first listed option in 7 of 8 opening choices. V1; four-model comparison planned.</p>
+      <h3><a href="https://github.com/vanshverma0401-wq/forward-forward-reconstruction">Forward-Forward reconstruction</a></h3>
+      <p>An independent re-evaluation of the AMSGA preprint (arXiv:2605.18804, with Salar Beigzad). The full method fell 3.3 points short of a matched baseline on MNIST; a local variant beat it on all five seed pairs (+2.2 on MNIST, +1.9 on Fashion-MNIST). Version 0.2.0; report in preparation.</p>
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/vanshverma0401-wq/founding-lines">Founding Lines</a></h3>
+      <p>A turn-based strategy world for studying how the way options are presented shapes language-model decisions; in four exploratory shuffled-order games, two small models each picked the first listed option in 7 of 8 opening choices. Version 1.0.1, with an offline replay viewer and a working paper.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/vanshverma0401-wq/basketball-stat-builder">Basketball Stat Builder</a></h3>
-      <p>Human-in-the-loop shot review for practice video, with suggested shots, an editable shot log and a stat line. V1; two-reviewer study planned.</p>
+      <p>Human-in-the-loop shot review for practice video, with suggested shots, an editable shot log and a stat line. Prototype; a measured two-reviewer check is planned.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vanshverma0401-wq/fingerprint-2026-12-16">Acreline: sealed home-value forecasts</a></h3>
+      <p>Forecasts for 27,737 U.S. ZIP codes, sealed before January to April 2027 was observed. The public commit holds only their SHA-256 fingerprints, so the forecasts can be scored honestly once the real values are published. In progress; scoring after the 2027 values are published.</p>
     </td>
   </tr>
 </table>
